@@ -619,7 +619,7 @@ figcaption { margin-top: 10px; font-size: .88rem; color: var(--muted); }
 [data-theme='night'] .theme-toggle .t-moon, [data-theme='night'] .drawer-theme .t-moon { display: none; }
 [data-theme='night'] .theme-toggle .t-sun, [data-theme='night'] .drawer-theme .t-sun { display: inline-flex; gap: .5em; align-items: center; }
 .drawer-theme .t-moon { display: inline-flex; gap: .5em; align-items: center; }
-@media (max-width: 1060px) { .theme-toggle { display: none; } }
+@media (max-width: 1060px) { .theme-toggle { margin-left: auto; } .theme-toggle + .menu-open { margin-left: 0; } }
 [data-theme='night'] {
   color-scheme: dark;
   --paper: #13171b; --tint: #191e23; --card: #1f252a; --line: #2e363c; --muted: #a5aeb6; --fg: #ece8df; --ink: #0c0f12; --white: #1f252a;
