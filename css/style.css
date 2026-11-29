@@ -728,7 +728,7 @@ body, .site-header, .card-engin, .search { transition: background-color .4s, col
 @media (max-width: 760px) { .page-real .band-cta-media img { aspect-ratio: 4 / 3; } }
 
 /* Menu mobile : les domaines d'expertise en sous-menu, sans photos */
-.drawer-sub { list-style: none; margin: 0 0 8px; padding: 0 0 0 14px; border-left: 1px solid var(--line); display: grid; gap: 2px; }
+.drawer-sub { list-style: none; margin: 0 0 8px; padding: 0 0 0 14px; border: 0; display: grid; gap: 2px; }
 .drawer-sub a { display: flex; align-items: center; justify-content: space-between; padding: 10px 12px; font-weight: 600; color: inherit; text-decoration: none; border-radius: 8px; }
 .drawer-sub a::after { content: '\203A'; opacity: 0; transform: translateX(-6px); transition: opacity .2s, transform .2s; font-size: 1.3em; line-height: 1; }
 .drawer-sub a:hover, .drawer-sub a:focus-visible, .drawer-sub a:active { background: var(--tint); }
